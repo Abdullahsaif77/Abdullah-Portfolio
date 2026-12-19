@@ -57,6 +57,20 @@ Instead of a static resume, it's an interactive experience: smooth animations, 3
 
 ---
 
+## 🖼 Screenshots
+
+| Hero | Projects |
+|---|---|
+| ![Hero](assets/screenshots/01-hero.png) | ![Projects](assets/screenshots/02-projects.png) |
+
+| Project Detail | About |
+|---|---|
+| ![Project Detail](assets/screenshots/03-project-detail.png) | ![About](assets/screenshots/04-about.png) |
+
+| Skills | Mobile |
+|---|---|
+| ![Skills](assets/screenshots/05-skills.png) | ![Mobile](assets/screenshots/06-mobile.png) |
+
 ## 🚀 Getting Started
 
 ### Prerequisites
