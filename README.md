@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Abdullah Portfolio
 
-## Getting Started
+> Personal portfolio of **Abdullah Jutt**, AI Software Engineer — showcasing AI and software development projects to clients and recruiters.
 
-First, run the development server:
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=flat-square)](https://abdullah-portfolio-navy.vercel.app/)
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=nextdotjs)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+
+![Portfolio Preview](assets/demo.gif)
+
+---
+
+## 📖 About
+
+A modern, fully responsive personal portfolio built to present my AI and software engineering work in a way that's easy for **clients and recruiters** to evaluate quickly.
+
+Instead of a static resume, it's an interactive experience: smooth animations, 3D elements, and a clean structure that puts projects and skills front and center — with a working contact form so opportunities can reach me directly.
+
+**🔗 Live:** [abdullah-portfolio-navy.vercel.app](https://abdullah-portfolio-navy.vercel.app/)
+
+---
+
+## ✨ Features
+
+- **Fully responsive** — optimized for mobile, tablet, and desktop
+- **Smooth animations & page transitions** — polished, modern feel throughout
+- **3D elements** — interactive visual depth in the hero and key sections
+- **Project showcase** — highlights AI and software development work
+- **Skills section** — clear overview of technical capabilities
+- **Working contact form** — email integration for direct inquiries
+- **Clean, recruiter-friendly layout** — information is scannable and intentional
+
+---
+
+## 🧭 Sections
+
+| Section | Purpose |
+|---|---|
+| **Hero** | Introduction, role, and primary call-to-action |
+| **About** | Background, focus areas, and what I bring to a team/client |
+| **Projects** | Featured AI & software projects with links and details |
+| **Skills** | Technical stack and tools |
+| **Contact** | Working contact form with email integration |
+
+---
+
+## 🛠 Tech Stack
+
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **3D:** Three.js / React Three Fiber *(adjust if different)*
+- **Email:** Contact form with email integration *(update provider — e.g. EmailJS / Resend / Nodemailer)*
+- **Deployment:** Vercel
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm / pnpm / yarn
+
+### Installation
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+# Clone the repository
+git clone https://github.com/<your-username>/Abdullah-Portfolio.git
+cd Abdullah-Portfolio
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Install dependencies
+npm install
